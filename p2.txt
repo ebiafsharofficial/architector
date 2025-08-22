@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ابی معمار</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>به وب‌سایت رسمی ابی خوش آمدید</h1>
+    <p>معمار و طراح داخلی با سبک‌های سنتی و مدرن</p>
+  </header>
+
+  <section class="about">
+    <h2>درباره من</h2>
+    <p>من ابی هستم، عاشق طراحی با متریال‌های طبیعی مثل سنگ، چوب، آجر و کاهگل. هدفم خلق فضاهایی با روح ایرانی و زیبایی جهانیه.</p>
+  </section>
+
+  <section class="gallery">
+    <h2>نمونه پروژه‌ها</h2>
+    <img src="images/your-photos.jpg" alt="نمونه طراحی">
+  </section>
+
+  <section class="contact">
+    <h2>تماس با من</h2>
+    <form>
+      <input type="text" placeholder="نام شما">
+      <input type="email" placeholder="ایمیل شما">
+      <textarea placeholder="پیام شما"></textarea>
+      <button type="submit">ارسال</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 ابی معمار</p>
+  </footer>
+</body>
+</html>
