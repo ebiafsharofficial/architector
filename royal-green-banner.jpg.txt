@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal Green</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>ROYAL GREEN</h1>
+  </header>
+
+  <section class="hero">
+    <img src="royal-green-banner.jpg" alt="Royal Green Villa" />
+  </section>
+
+  <section class="intro">
+    <h2>Welcome to Royal Green</h2>
+    <p>
+      Discover the elegance of modern luxury design with Royal Green.
+      Our villa combines classic materials such as brick and stucco with contemporary style.
+    </p>
+  </section>
+
+  <section class="features">
+    <h2>Features</h2>
+    <ul>
+      <li>Modern brick and stucco exterior</li>
+      <li>Elegant architectural lines and columns</li>
+      <li>Ambient lighting</li>
+    </ul>
+  </section>
+
+  <section class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@royalgreen.com</p>
+    <p>Phone: +98 912 000 0000</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Royal Green. All rights reserved.</p>
+  </footer>
+</body>
+</html>
